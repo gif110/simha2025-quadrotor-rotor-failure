@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+cmake-build-*/
+Testing/
+
+# Compiled objects & binaries
+*.o
+*.obj
+*.a
+*.so
+*.out
+
+# Simulation raw data (curated figures/ stay tracked for GitHub showcase)
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
